@@ -1,0 +1,5 @@
+PRODUCT_NAME = ReceptorTests
+PRODUCT_BUNDLE_IDENTIFIER = gg.flew.ReceptorTests
+
+TEST_HOST = $(BUILT_PRODUCTS_DIR)/Receptor.app/Contents/MacOS/Receptor
+BUNDLE_LOADER = $(TEST_HOST)

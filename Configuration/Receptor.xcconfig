@@ -1,0 +1,15 @@
+PRODUCT_NAME = Receptor
+PRODUCT_BUNDLE_IDENTIFIER = gg.flew.Receptor
+
+ENABLE_HARDENED_RUNTIME = YES
+
+SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor
+SWIFT_EMIT_LOC_STRINGS = YES
+
+INFOPLIST_KEY_CFBundleDisplayName = Receptor
+INFOPLIST_KEY_LSApplicationCategoryType = public.app-category.developer-tools
+INFOPLIST_KEY_NSHumanReadableCopyright = Copyright © 2026 Flew. Released under the MIT License.
+INFOPLIST_KEY_NSPrincipalClass = NSApplication
+
+MTL_FAST_MATH = YES
+MTL_LANGUAGE_REVISION = Metal31

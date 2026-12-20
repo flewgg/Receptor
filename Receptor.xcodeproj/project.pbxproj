@@ -1,0 +1,318 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		738C022D0E274B1ACB684FA8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 738C022D0E274B08CB684FA8 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 738C022D0E274B14CB684FA8;
+			remoteInfo = Receptor;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		738C022D0E274B20CB684FA8 /* Receptor.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Receptor.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		738C022D0E274B23CB684FA8 /* ReceptorTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ReceptorTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		738C022D0E274B26CB684FA8 /* Receptor.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Receptor.xcconfig; sourceTree = "<group>"; };
+		738C022D0E274B29CB684FA8 /* ReceptorTests.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = ReceptorTests.xcconfig; sourceTree = "<group>"; };
+		738C022D0E274B2CCB684FA8 /* Project.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Project.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		738C022D0E274B2FCB684FA8 /* Receptor */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Receptor;
+			sourceTree = "<group>";
+		};
+		738C022D0E274B32CB684FA8 /* ReceptorTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ReceptorTests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		738C022D0E274B35CB684FA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		738C022D0E274B38CB684FA8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		738C022D0E274B0BCB684FA8 = {
+			isa = PBXGroup;
+			children = (
+				738C022D0E274B2FCB684FA8 /* Receptor */,
+				738C022D0E274B32CB684FA8 /* ReceptorTests */,
+				738C022D0E274B0ECB684FA8 /* Configuration */,
+				738C022D0E274B11CB684FA8 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		738C022D0E274B0ECB684FA8 /* Configuration */ = {
+			isa = PBXGroup;
+			children = (
+				738C022D0E274B2CCB684FA8 /* Project.xcconfig */,
+				738C022D0E274B26CB684FA8 /* Receptor.xcconfig */,
+				738C022D0E274B29CB684FA8 /* ReceptorTests.xcconfig */,
+			);
+			path = Configuration;
+			sourceTree = "<group>";
+		};
+		738C022D0E274B11CB684FA8 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				738C022D0E274B20CB684FA8 /* Receptor.app */,
+				738C022D0E274B23CB684FA8 /* ReceptorTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		738C022D0E274B14CB684FA8 /* Receptor */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 738C022D0E274B47CB684FA8 /* Build configuration list for PBXNativeTarget "Receptor" */;
+			buildPhases = (
+				738C022D0E274B3BCB684FA8 /* Sources */,
+				738C022D0E274B35CB684FA8 /* Frameworks */,
+				738C022D0E274B41CB684FA8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				738C022D0E274B2FCB684FA8 /* Receptor */,
+			);
+			name = Receptor;
+			packageProductDependencies = (
+			);
+			productName = Receptor;
+			productReference = 738C022D0E274B20CB684FA8 /* Receptor.app */;
+			productType = "com.apple.product-type.application";
+		};
+		738C022D0E274B17CB684FA8 /* ReceptorTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 738C022D0E274B4ACB684FA8 /* Build configuration list for PBXNativeTarget "ReceptorTests" */;
+			buildPhases = (
+				738C022D0E274B3ECB684FA8 /* Sources */,
+				738C022D0E274B38CB684FA8 /* Frameworks */,
+				738C022D0E274B44CB684FA8 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				738C022D0E274B1DCB684FA8 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				738C022D0E274B32CB684FA8 /* ReceptorTests */,
+			);
+			name = ReceptorTests;
+			packageProductDependencies = (
+			);
+			productName = ReceptorTests;
+			productReference = 738C022D0E274B23CB684FA8 /* ReceptorTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		738C022D0E274B08CB684FA8 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2700;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					738C022D0E274B14CB684FA8 = {
+						CreatedOnToolsVersion = 27.0;
+					};
+					738C022D0E274B17CB684FA8 = {
+						CreatedOnToolsVersion = 27.0;
+						TestTargetID = 738C022D0E274B14CB684FA8;
+					};
+				};
+			};
+			buildConfigurationList = 738C022D0E274B4DCB684FA8 /* Build configuration list for PBXProject "Receptor" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 738C022D0E274B0BCB684FA8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 738C022D0E274B11CB684FA8 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				738C022D0E274B14CB684FA8 /* Receptor */,
+				738C022D0E274B17CB684FA8 /* ReceptorTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		738C022D0E274B41CB684FA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		738C022D0E274B44CB684FA8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		738C022D0E274B3BCB684FA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		738C022D0E274B3ECB684FA8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		738C022D0E274B1DCB684FA8 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 738C022D0E274B14CB684FA8 /* Receptor */;
+			targetProxy = 738C022D0E274B1ACB684FA8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		738C022D0E274B50CB684FA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B2CCB684FA8 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		738C022D0E274B53CB684FA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B2CCB684FA8 /* Project.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		738C022D0E274B56CB684FA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B26CB684FA8 /* Receptor.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		738C022D0E274B59CB684FA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B26CB684FA8 /* Receptor.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+		738C022D0E274B5CCB684FA8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B29CB684FA8 /* ReceptorTests.xcconfig */;
+			buildSettings = {
+			};
+			name = Debug;
+		};
+		738C022D0E274B5FCB684FA8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 738C022D0E274B29CB684FA8 /* ReceptorTests.xcconfig */;
+			buildSettings = {
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		738C022D0E274B47CB684FA8 /* Build configuration list for PBXNativeTarget "Receptor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				738C022D0E274B56CB684FA8 /* Debug */,
+				738C022D0E274B59CB684FA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		738C022D0E274B4ACB684FA8 /* Build configuration list for PBXNativeTarget "ReceptorTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				738C022D0E274B5CCB684FA8 /* Debug */,
+				738C022D0E274B5FCB684FA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		738C022D0E274B4DCB684FA8 /* Build configuration list for PBXProject "Receptor" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				738C022D0E274B50CB684FA8 /* Debug */,
+				738C022D0E274B53CB684FA8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 738C022D0E274B08CB684FA8 /* Project object */;
+}
