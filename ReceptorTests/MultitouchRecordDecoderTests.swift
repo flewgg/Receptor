@@ -14,19 +14,20 @@ struct MultitouchRecordDecoderTests {
     }
 
     private func bytes(for records: [Record]) -> [UInt8] {
-        typealias Offset = MultitouchRecordDecoder.Offset
-        var buffer = [UInt8](repeating: 0, count: records.count * MultitouchRecordDecoder.recordStride)
+        // Keep the known device layout independent of the decoder being tested.
+        let recordStride = 96
+        var buffer = [UInt8](repeating: 0, count: records.count * recordStride)
         buffer.withUnsafeMutableBytes { raw in
             for (index, record) in records.enumerated() {
-                let base = index * MultitouchRecordDecoder.recordStride
-                raw.storeBytes(of: record.identifier, toByteOffset: base + Offset.pathIdentifier, as: Int32.self)
-                raw.storeBytes(of: record.state, toByteOffset: base + Offset.state, as: Int32.self)
-                raw.storeBytes(of: record.position.x, toByteOffset: base + Offset.normalizedX, as: Float.self)
-                raw.storeBytes(of: record.position.y, toByteOffset: base + Offset.normalizedY, as: Float.self)
-                raw.storeBytes(of: record.size, toByteOffset: base + Offset.size, as: Float.self)
-                raw.storeBytes(of: record.angle, toByteOffset: base + Offset.angle, as: Float.self)
-                raw.storeBytes(of: record.majorAxis, toByteOffset: base + Offset.majorAxis, as: Float.self)
-                raw.storeBytes(of: record.minorAxis, toByteOffset: base + Offset.minorAxis, as: Float.self)
+                let base = index * recordStride
+                raw.storeBytes(of: record.identifier, toByteOffset: base + 16, as: Int32.self)
+                raw.storeBytes(of: record.state, toByteOffset: base + 20, as: Int32.self)
+                raw.storeBytes(of: record.position.x, toByteOffset: base + 32, as: Float.self)
+                raw.storeBytes(of: record.position.y, toByteOffset: base + 36, as: Float.self)
+                raw.storeBytes(of: record.size, toByteOffset: base + 48, as: Float.self)
+                raw.storeBytes(of: record.angle, toByteOffset: base + 56, as: Float.self)
+                raw.storeBytes(of: record.majorAxis, toByteOffset: base + 60, as: Float.self)
+                raw.storeBytes(of: record.minorAxis, toByteOffset: base + 64, as: Float.self)
             }
         }
         return buffer

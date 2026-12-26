@@ -58,14 +58,14 @@ struct TouchFieldTests {
         #expect(field.ripples.isEmpty)
     }
 
-    @Test func firmerTapsMakeStrongerRipples() {
+    @Test func firmerTapsMakeStrongerRipples() throws {
         field.ingest([contact(1, size: 0.4)], at: 0)
         field.ingest([], at: 0.05)
         field.ingest([contact(2, size: 1.6)], at: 1)
         field.ingest([], at: 1.05)
 
         let strengths = field.ripples.map(\.strength)
-        #expect(strengths.count == 2)
+        try #require(strengths.count == 2)
         #expect(strengths[0] < strengths[1])
     }
 
@@ -87,8 +87,8 @@ struct TouchFieldTests {
 
     @Test func givesEachFingerItsOwnColor() {
         field.ingest([contact(1), contact(2), contact(3)], at: 0)
-        let slots = Set(field.fingers.values.map(\.slot))
-        #expect(slots.count == 3)
+        let colors = Set(encode(at: 0).fingers.map(\.color))
+        #expect(colors.count == 3)
     }
 
     @Test func neverEncodesMoreFingersThanTheShaderAccepts() {
